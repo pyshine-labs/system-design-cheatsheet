@@ -97,7 +97,7 @@ Client ──► Cache (Redis) ──► Database
 
 **Tools:** Redis, Memcached, Varnish, Cloudflare Cache
 
-**Deep dive:** [Learn Redis in a Single Post](https://pyshine.com/Learn-Redis-in-One-Post-Complete-Tutorial-Data-Structures-Persistence-Clustering-Quick-Start/)
+**Deep dive:** [Learn Redis in a Single Post](https://pyshine.com/Learn-Redis-in-One-Post-Complete-Tutorial-Data-Structures-Caching-Persistence-Quick-Start/)
 
 ## Database Scaling
 
@@ -228,7 +228,7 @@ Producer ──► [ Queue ] ──► Consumer
 
 **Deep dives:**
 - [Learn GraphQL in a Single Post](https://pyshine.com/Learn-GraphQL-in-One-Post-Complete-Tutorial-Schema-Queries-Mutations-Resolvers-Apollo-Quick-Start/)
-- [Learn gRPC in a Single Post](https://pyshine.com/Learn-gRPC-in-One-Post-Complete-Tutorial-Protobuf-Streaming-Interceptor-Quick-Start/)
+- [Learn gRPC in a Single Post](https://pyshine.com/Learn-gRPC-Protobuf-in-One-Post-Complete-Tutorial-Proto-Streaming-Interceptors-Quick-Start/)
 
 ## CDN (Content Delivery Network)
 
@@ -399,18 +399,18 @@ Want to go deeper on any topic? Read the complete single-post tutorials on **[Py
 | WebSocket (Real-time) | [Learn WebSocket in a Single Post](https://pyshine.com/Learn-WebSocket-in-One-Post-Complete-Tutorial-Handshake-Frames-Scaling-Quick-Start/) |
 | OAuth 2.0 (Auth) | [Learn OAuth 2.0 in a Single Post](https://pyshine.com/Learn-OAuth-2-OIDC-in-One-Post-Complete-Tutorial-Flows-Tokens-PKCE-Security-Quick-Start/) |
 | RabbitMQ (Message Queue) | [Learn RabbitMQ in a Single Post](https://pyshine.com/Learn-RabbitMQ-in-One-Post-Complete-Tutorial-Exchanges-Queues-Reliability-Quick-Start/) |
-| Redis (Cache) | [Learn Redis in a Single Post](https://pyshine.com/Learn-Redis-in-One-Post-Complete-Tutorial-Data-Structures-Persistence-Clustering-Quick-Start/) |
-| PostgreSQL (Database) | [Learn PostgreSQL in a Single Post](https://pyshine.com/Learn-PostgreSQL-in-One-Post-Complete-Tutorial-Schema-Indexes-Transactions-Quick-Start/) |
-| Docker (Containers) | [Learn Docker in a Single Post](https://pyshine.com/Learn-Docker-in-One-Post-Complete-Tutorial-Images-Containers-Compose-Production-Quick-Start/) |
-| Kubernetes (Orchestration) | [Learn Kubernetes in a Single Post](https://pyshine.com/Learn-Kubernetes-in-One-Post-Complete-Tutorial-Pods-Services-Deployments-Ingress-Quick-Start/) |
+| Redis (Cache) | [Learn Redis in a Single Post](https://pyshine.com/Learn-Redis-in-One-Post-Complete-Tutorial-Data-Structures-Caching-Persistence-Quick-Start/) |
+| PostgreSQL (Database) | [Learn PostgreSQL in a Single Post](https://pyshine.com/Learn-PostgreSQL-in-One-Post-Complete-Tutorial-Indexes-MVCC-Performance-Quick-Start/) |
+| Docker (Containers) | [Learn Docker in a Single Post](https://pyshine.com/Learn-Docker-in-One-Post-Complete-Tutorial-Dockerfile-Volumes-Compose-Quick-Start/) |
+| Kubernetes (Orchestration) | [Learn Kubernetes in a Single Post](https://pyshine.com/Learn-Kubernetes-in-One-Post-Complete-Tutorial-Pods-Deployments-Services-Production-Quick-Start/) |
 | GraphQL (API) | [Learn GraphQL in a Single Post](https://pyshine.com/Learn-GraphQL-in-One-Post-Complete-Tutorial-Schema-Queries-Mutations-Resolvers-Apollo-Quick-Start/) |
-| gRPC (API) | [Learn gRPC in a Single Post](https://pyshine.com/Learn-gRPC-in-One-Post-Complete-Tutorial-Protobuf-Streaming-Interceptor-Quick-Start/) |
+| gRPC (API) | [Learn gRPC in a Single Post](https://pyshine.com/Learn-gRPC-Protobuf-in-One-Post-Complete-Tutorial-Proto-Streaming-Interceptors-Quick-Start/) |
 | Next.js (Frontend) | [Learn Next.js App Router in a Single Post](https://pyshine.com/Learn-Next-js-App-Router-in-One-Post-Complete-Tutorial-Server-Components-Caching-Server-Actions-Quick-Start/) |
 | Computer Architecture | [Learn Computer Architecture in a Single Post](https://pyshine.com/Learn-Computer-Architecture-in-One-Post-Complete-Tutorial-Pipeline-Memory-Cache-Multicore-Quick-Start/) |
-| Operating Systems | [Learn Operating Systems in a Single Post](https://pyshine.com/Learn-Operating-Systems-in-One-Post-Complete-Tutorial-Processes-Threads-Memory-Scheduling-Quick-Start/) |
-| Networking | [Learn Networking in a Single Post](https://pyshine.com/Learn-Networking-in-One-Post-Complete-Tutorial-OSI-IP-TCP-HTTP-Quick-Start/) |
+| Operating Systems | [Learn Operating Systems in a Single Post](https://pyshine.com/Learn-Operating-Systems-in-One-Post-Complete-Tutorial-Processes-Memory-Threads-Quick-Start/) |
+| Networking | [Learn Networking in a Single Post](https://pyshine.com/Learn-Computer-Networking-in-One-Post-Complete-Tutorial-OSI-TCP-UDP-HTTP-Quick-Start/) |
 | Probability & Statistics for ML | [Learn Probability and Statistics for ML in a Single Post](https://pyshine.com/Learn-Probability-and-Statistics-for-ML-in-One-Post-Complete-Tutorial-Distributions-Bayes-Inference-Quick-Start/) |
-| Linear Algebra | [Learn Linear Algebra in a Single Post](https://pyshine.com/Learn-Linear-Algebra-in-One-Post-Complete-Tutorial-Vectors-Matrices-Eigenvalues-Quick-Start/) |
+| Linear Algebra | [Learn Linear Algebra in a Single Post](https://pyshine.com/Learn-Linear-Algebra-for-ML-in-One-Post-Complete-Tutorial-Vectors-Matrices-SVD-Eigen-Quick-Start/) |
 
 ## Contributing
 
